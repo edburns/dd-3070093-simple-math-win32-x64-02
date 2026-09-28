@@ -1,0 +1,2 @@
+# dd-3070264-object-format-20260928-122443-4-readme-only-b
+Disposable Git object-format experiment for DevDiv work item 3070264

@@ -1,0 +1,101 @@
+{
+  "workItem": 3070264,
+  "startedAtUtc": "2026-09-28T12:24:43.3648326Z",
+  "completedAtUtc": "2026-09-28T12:25:08.5853398Z",
+  "observations": [
+    {
+      "sequence": 1,
+      "condition": "readme-only",
+      "replicate": "a",
+      "licenseTemplate": null,
+      "repository": "edburns/dd-3070264-object-format-20260928-122443-1-readme-only-a",
+      "repositoryId": 1392646218,
+      "createdAtClientUtc": "2026-09-28T12:24:43.7985351Z",
+      "createdAtGitHubUtc": "2026-09-28T12:24:44Z",
+      "githubRequestId": "D5F6:34B31A:72F00AE:17C361C0:6ABA5C8B",
+      "defaultBranch": "main",
+      "apiHead": "6a3339c3aa5d12d6d3abbd64eee7e54565f3a186",
+      "apiHeadLength": 40,
+      "cloneObjectFormat": "sha1",
+      "cloneHead": "6a3339c3aa5d12d6d3abbd64eee7e54565f3a186",
+      "cloneHeadType": "commit",
+      "initialFiles": [
+        "README.md"
+      ],
+      "requestArtifact": "requests\\1-readme-only-a.json",
+      "responseArtifact": "responses\\1-readme-only-a.txt",
+      "clonePath": "clones\\dd-3070264-object-format-20260928-122443-1-readme-only-a"
+    },
+    {
+      "sequence": 2,
+      "condition": "readme-plus-mit",
+      "replicate": "a",
+      "licenseTemplate": "mit",
+      "repository": "edburns/dd-3070264-object-format-20260928-122443-2-readme-plus-mit-a",
+      "repositoryId": 1392646411,
+      "createdAtClientUtc": "2026-09-28T12:24:50.1650312Z",
+      "createdAtGitHubUtc": "2026-09-28T12:24:50Z",
+      "githubRequestId": "BAB2:3246EB:44C85E4:E3927D7:6ABA5C92",
+      "defaultBranch": "main",
+      "apiHead": "0a3f27790938a45f39b9ad03e9eb1f2ec184ad55",
+      "apiHeadLength": 40,
+      "cloneObjectFormat": "sha1",
+      "cloneHead": "0a3f27790938a45f39b9ad03e9eb1f2ec184ad55",
+      "cloneHeadType": "commit",
+      "initialFiles": [
+        "LICENSE",
+        "README.md"
+      ],
+      "requestArtifact": "requests\\2-readme-plus-mit-a.json",
+      "responseArtifact": "responses\\2-readme-plus-mit-a.txt",
+      "clonePath": "clones\\dd-3070264-object-format-20260928-122443-2-readme-plus-mit-a"
+    },
+    {
+      "sequence": 3,
+      "condition": "readme-plus-mit",
+      "replicate": "b",
+      "licenseTemplate": "mit",
+      "repository": "edburns/dd-3070264-object-format-20260928-122443-3-readme-plus-mit-b",
+      "repositoryId": 1392646603,
+      "createdAtClientUtc": "2026-09-28T12:24:56.0405236Z",
+      "createdAtGitHubUtc": "2026-09-28T12:24:56Z",
+      "githubRequestId": "A05A:1EDC:6B4F77:164C154:6ABA5C98",
+      "defaultBranch": "main",
+      "apiHead": "071da03733d9ee0435d5a104f4e8c008aaca544e",
+      "apiHeadLength": 40,
+      "cloneObjectFormat": "sha1",
+      "cloneHead": "071da03733d9ee0435d5a104f4e8c008aaca544e",
+      "cloneHeadType": "commit",
+      "initialFiles": [
+        "LICENSE",
+        "README.md"
+      ],
+      "requestArtifact": "requests\\3-readme-plus-mit-b.json",
+      "responseArtifact": "responses\\3-readme-plus-mit-b.txt",
+      "clonePath": "clones\\dd-3070264-object-format-20260928-122443-3-readme-plus-mit-b"
+    },
+    {
+      "sequence": 4,
+      "condition": "readme-only",
+      "replicate": "b",
+      "licenseTemplate": null,
+      "repository": "edburns/dd-3070264-object-format-20260928-122443-4-readme-only-b",
+      "repositoryId": 1392646794,
+      "createdAtClientUtc": "2026-09-28T12:25:02.2233716Z",
+      "createdAtGitHubUtc": "2026-09-28T12:25:02Z",
+      "githubRequestId": "7C83:AFC68:48A657A:F1CAF6C:6ABA5C9E",
+      "defaultBranch": "main",
+      "apiHead": "144952d2322179538ae42d434ca2a9710f7030e8",
+      "apiHeadLength": 40,
+      "cloneObjectFormat": "sha1",
+      "cloneHead": "144952d2322179538ae42d434ca2a9710f7030e8",
+      "cloneHeadType": "commit",
+      "initialFiles": [
+        "README.md"
+      ],
+      "requestArtifact": "requests\\4-readme-only-b.json",
+      "responseArtifact": "responses\\4-readme-only-b.txt",
+      "clonePath": "clones\\dd-3070264-object-format-20260928-122443-4-readme-only-b"
+    }
+  ]
+}

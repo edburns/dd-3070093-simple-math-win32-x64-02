@@ -1,0 +1,34 @@
+[
+  {
+    "clone": "clones\\dd-3070264-object-format-20260928-122443-1-readme-only-a",
+    "sourceFileCount": 28,
+    "sourceBytes": 30646.0,
+    "archive": "clones\\dd-3070264-object-format-20260928-122443-1-readme-only-a\\git-metadata.zip",
+    "archiveBytes": 18269,
+    "archiveSha256": "49b2065800bd08a8c1f4899571c0ec8fed7ad83bc62750b458ddf4a20d491383"
+  },
+  {
+    "clone": "clones\\dd-3070264-object-format-20260928-122443-2-readme-plus-mit-a",
+    "sourceFileCount": 28,
+    "sourceBytes": 31434.0,
+    "archive": "clones\\dd-3070264-object-format-20260928-122443-2-readme-plus-mit-a\\git-metadata.zip",
+    "archiveBytes": 19014,
+    "archiveSha256": "1c90c3916d3590e9bcbc692ab1669bdd5a490f5bc6d0094be58fd413db1a5c23"
+  },
+  {
+    "clone": "clones\\dd-3070264-object-format-20260928-122443-3-readme-plus-mit-b",
+    "sourceFileCount": 28,
+    "sourceBytes": 31433.0,
+    "archive": "clones\\dd-3070264-object-format-20260928-122443-3-readme-plus-mit-b\\git-metadata.zip",
+    "archiveBytes": 19015,
+    "archiveSha256": "c370295d2424632a2980b7a52707f4774e3f07444fe284f63a31a9d4d6598e17"
+  },
+  {
+    "clone": "clones\\dd-3070264-object-format-20260928-122443-4-readme-only-b",
+    "sourceFileCount": 28,
+    "sourceBytes": 30647.0,
+    "archive": "clones\\dd-3070264-object-format-20260928-122443-4-readme-only-b\\git-metadata.zip",
+    "archiveBytes": 18270,
+    "archiveSha256": "131fb7fb92893a7351506d0fa140dedd1187c423c8ed8465b875b8a81cd69ef4"
+  }
+]

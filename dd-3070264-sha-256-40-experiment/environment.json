@@ -1,0 +1,11 @@
+{
+  "workItem": 3070264,
+  "startedAtUtc": "2026-09-28T12:24:43.3648326Z",
+  "githubLogin": "edburns",
+  "githubCliVersion": "gh version 2.100.0 (2026-09-03)\nhttps://github.com/cli/cli/releases/tag/v2.100.0",
+  "gitVersion": "git version 2.55.0.windows.3",
+  "localDefaultObjectFormat": "sha1",
+  "machine": "CPC-edbur-ZSKPP",
+  "operatingSystem": "Microsoft Windows NT 10.0.26200.0",
+  "repositoryPrefix": "dd-3070264-object-format-20260928-122443"
+}
